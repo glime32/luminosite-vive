@@ -12,6 +12,8 @@ Le programme prend le périphérique « Video Bus », d'où viennent ces touches
 
 ## Installer
 
+**Télécharger :** [dernière version](https://github.com/glime32/luminosite-vive/releases/latest), déjà compilé pour Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/luminosite-vive
 cd luminosite-vive

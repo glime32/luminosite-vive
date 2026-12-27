@@ -12,6 +12,8 @@ It takes the "Video Bus" input device, where these keys come from, and copies it
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/luminosite-vive/releases/latest), built for Linux x86-64.
+
 ```sh
 git clone https://github.com/glime32/luminosite-vive
 cd luminosite-vive
